@@ -1,0 +1,53 @@
+{
+  "format": "inference-v1",
+  "runs": {
+    "A": {
+      "checkpoint": "checkpoints/A.pt",
+      "sha256": "656675037c4a8ccabbfa26a42ab9b132173759003f727d76ad97064d8a971ef9",
+      "bytes": 1175144,
+      "original_checkpoint_sha256": "50d6196bd9f0ebba950d922a10aa7f549e26e0cb59ee72c0de61804f11359ec5",
+      "best_epoch": 61,
+      "original_epoch_validation": "AMP"
+    },
+    "B": {
+      "checkpoint": "checkpoints/B.pt",
+      "sha256": "a6ad309b51e8b77d57e9e6a327ab8acbab07f8f15097801d73068409db302285",
+      "bytes": 44772490,
+      "original_checkpoint_sha256": "f4aaf6022131098004c21b26e58f07fbe65fcd9fc2592886b55b2fe6d12a4b47",
+      "best_epoch": 61,
+      "original_epoch_validation": "FP32"
+    },
+    "C": {
+      "checkpoint": "checkpoints/C.pt",
+      "sha256": "e78cbc21c4d401d23cb07b1257a0d4b4ab442c71d2764111feba442c4f399529",
+      "bytes": 44776522,
+      "original_checkpoint_sha256": "0745a07aa14c47017ec6a39c9c75b3ee11fff69227169bcc39ebcce05a3de6a4",
+      "best_epoch": 100,
+      "original_epoch_validation": "FP32"
+    },
+    "D": {
+      "checkpoint": "checkpoints/D.pt",
+      "sha256": "aff27557b72577f795838fb8f878356205c813c849b10f8dcf3255c0ea46e46e",
+      "bytes": 44776330,
+      "original_checkpoint_sha256": "9b731deeb1cad5a63855358bea5c722d40c7a6d49805783592a767408c9d8425",
+      "best_epoch": 98,
+      "original_epoch_validation": "FP32"
+    },
+    "E": {
+      "checkpoint": "checkpoints/E.pt",
+      "sha256": "e7b47350235fd024b5986110dcc68816994074bf622ca72b10aee3d1f54dbe23",
+      "bytes": 45142154,
+      "original_checkpoint_sha256": "a012461b90f4b5ec71cb9c75a3837b7ae5ab77346c6ab01478342abe31b41885",
+      "best_epoch": 94,
+      "original_epoch_validation": "FP32"
+    },
+    "F": {
+      "checkpoint": "checkpoints/F.pt",
+      "sha256": "c631649f5b4cb8ac1d87ece8e103ec14eb88597e3beb9f677967375bc91a0859",
+      "bytes": 343274650,
+      "original_checkpoint_sha256": "2b8fa85b7cdcb8e297d55976c7af76b1f007780290d3e9aabeb7ce42bff00d53",
+      "best_epoch": 8,
+      "original_epoch_validation": "FP32"
+    }
+  }
+}

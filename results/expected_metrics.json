@@ -1,0 +1,96 @@
+{
+  "seed": 42,
+  "evaluation_precision": "FP32",
+  "models": {
+    "A": {
+      "model": "cnn",
+      "image_size": 32,
+      "batch_size": 128,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.8278,
+        "loss": 0.5361651388227939
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.8191,
+        "loss": 0.5547966698169708
+      }
+    },
+    "B": {
+      "model": "resnet18",
+      "image_size": 32,
+      "batch_size": 128,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.8228,
+        "loss": 0.615568365381658
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.8129,
+        "loss": 0.6706344842910766
+      }
+    },
+    "C": {
+      "model": "resnet18",
+      "image_size": 32,
+      "batch_size": 128,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.8778,
+        "loss": 0.36645114105939863
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.8718,
+        "loss": 0.3875760909318924
+      }
+    },
+    "D": {
+      "model": "resnet18",
+      "image_size": 32,
+      "batch_size": 128,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.9526,
+        "loss": 0.18956469770781695
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.946,
+        "loss": 0.20077654910087586
+      }
+    },
+    "E": {
+      "model": "se_resnet18",
+      "image_size": 32,
+      "batch_size": 128,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.9508,
+        "loss": 0.2063184024354443
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.9444,
+        "loss": 0.21316039872169495
+      }
+    },
+    "F": {
+      "model": "vit_b16",
+      "image_size": 224,
+      "batch_size": 16,
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.9818,
+        "loss": 0.07815821863599122
+      },
+      "test": {
+        "samples": 10000,
+        "accuracy": 0.979,
+        "loss": 0.08245666011080612
+      }
+    }
+  }
+}
